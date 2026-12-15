@@ -37,7 +37,7 @@ Total: **11,807** lines of code across **136** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 638 · **Forks**: 47 · **Open issues**: 169 · **Contributors**: 20
+- **Stars**: 640 · **Forks**: 47 · **Open issues**: 169 · **Contributors**: 20
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **11,807** lines of code across **136** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 3 | 1 | 0 | 0 | 1 | 9 |
-| last60d | 2026-10-15 | 4 | 4 | 2 | 1 | 1 | 16 |
-| 90d | 2026-09-15 | 5 | 5 | 2 | 1 | 1 | 20 |
-| last180d | 2026-06-17 | 5 | 6 | 2 | 1 | 1 | 21 |
-| 360d | 2025-12-19 | 5 | 29 | 2 | 2 | 1 | 61 |
-| last720d | 2024-12-24 | 10 | 50 | 2 | 14 | 4 | 109 |
+| 30d | 2026-11-15 | 3 | 1 | 0 | 0 | 1 | 9 |
+| last60d | 2026-10-16 | 4 | 4 | 2 | 1 | 1 | 16 |
+| 90d | 2026-09-16 | 5 | 5 | 2 | 1 | 1 | 20 |
+| last180d | 2026-06-18 | 5 | 6 | 2 | 1 | 1 | 21 |
+| 360d | 2025-12-20 | 5 | 29 | 2 | 2 | 1 | 61 |
+| last720d | 2024-12-25 | 10 | 50 | 2 | 14 | 4 | 109 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for twitch-tui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:08:32Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:16:41Z._
