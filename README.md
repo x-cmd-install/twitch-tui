@@ -47,12 +47,12 @@ Total: **11,807** lines of code across **136** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 4 | 1 | 0 | 0 | 1 | 7 |
-| last60d | 2026-10-23 | 5 | 4 | 2 | 1 | 1 | 17 |
-| 90d | 2026-09-23 | 6 | 5 | 2 | 1 | 1 | 22 |
-| last180d | 2026-06-25 | 6 | 6 | 2 | 1 | 1 | 23 |
-| 360d | 2025-12-27 | 6 | 29 | 2 | 2 | 1 | 61 |
-| last720d | 2025-01-01 | 11 | 50 | 2 | 13 | 4 | 111 |
+| 30d | 2026-11-23 | 4 | 1 | 0 | 0 | 1 | 7 |
+| last60d | 2026-10-24 | 5 | 4 | 2 | 1 | 1 | 17 |
+| 90d | 2026-09-24 | 6 | 5 | 2 | 1 | 1 | 22 |
+| last180d | 2026-06-26 | 6 | 6 | 2 | 1 | 1 | 23 |
+| 360d | 2025-12-28 | 6 | 29 | 2 | 2 | 1 | 61 |
+| last720d | 2025-01-02 | 11 | 50 | 2 | 13 | 3 | 111 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for twitch-tui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:36:47Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:51:29Z._
