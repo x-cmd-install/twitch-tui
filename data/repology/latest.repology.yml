@@ -3,8 +3,8 @@
   srcname: twitch-tui
   binname: twitch-tui
   visiblename: twitch-tui
-  version: 3.0.1
-  origversion: 3.0.1-1
+  version: 3.0.3
+  origversion: 3.0.3-1
   status: newest
   summary: Twitch chat in the terminal
   licenses:
@@ -26,9 +26,9 @@
   srcname: net-p2p/twitch-tui
   binname: twitch-tui
   visiblename: net-p2p/twitch-tui
-  version: 3.0.0
+  version: 3.0.4
   origversion: null
-  status: outdated
+  status: untrusted
   summary: Twitch chat in the terminal
   maintainers:
     - yuri@freebsd.org
@@ -39,9 +39,9 @@
   srcname: twitch-tui
   binname: twitch-tui
   visiblename: twitch-tui
-  version: 3.0.0
-  origversion: 3.0.0-1
-  status: outdated
+  version: 3.0.3
+  origversion: 3.0.3-1
+  status: newest
   summary: Twitch chat in the terminal
   licenses:
     - MIT
@@ -51,8 +51,8 @@
   srcname: twitch-tui
   binname: twitch-tui
   visiblename: twitch-tui
-  version: 3.0.1
-  origversion: 3.0.1-1
+  version: 3.0.3
+  origversion: 3.0.3-1
   status: newest
   summary: Twitch chat in the terminal
   licenses:
@@ -63,8 +63,8 @@
   srcname: twitch-tui
   binname: twitch-tui
   visiblename: twitch-tui
-  version: 3.0.1
-  origversion: 3.0.1-1
+  version: 3.0.3
+  origversion: 3.0.3-1
   status: newest
   summary: Twitch chat in the terminal
   licenses:
@@ -139,9 +139,9 @@
 - repo: nix_unstable
   srcname: twitch-tui
   visiblename: twitch-tui
-  version: 3.0.0
+  version: 3.0.3
   origversion: null
-  status: outdated
+  status: newest
   summary: Twitch chat in the terminal
   maintainers:
     - lord@mzte.de
@@ -183,3 +183,15 @@
     - schmonz@netbsd.org
   categories:
     - chat
+- repo: vaur
+  srcname: twitch-tui-git
+  binname: twitch-tui-git
+  visiblename: twitch-tui-git
+  version: 2.6.19.r0.c1c79f0
+  origversion: 2.6.19.r0.c1c79f0-1
+  status: rolling
+  summary: Twitch chat in the terminal
+  maintainers:
+    - aethar@aur
+  licenses:
+    - MIT
