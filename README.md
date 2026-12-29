@@ -47,12 +47,21 @@ Total: **11,807** lines of code across **136** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 0 | 0 | 0 | 1 | 7 |
-| last60d | 2026-10-29 | 5 | 3 | 2 | 1 | 1 | 16 |
-| 90d | 2026-09-29 | 6 | 5 | 2 | 1 | 1 | 22 |
-| last180d | 2026-07-01 | 6 | 6 | 2 | 1 | 1 | 23 |
-| 360d | 2026-01-02 | 6 | 29 | 2 | 2 | 1 | 59 |
-| last720d | 2025-01-07 | 10 | 50 | 2 | 13 | 3 | 109 |
+| 30d | 2026-11-29 | 3 | 0 | 0 | 0 | 1 | 7 |
+| last60d | 2026-10-30 | 5 | 3 | 2 | 1 | 1 | 16 |
+| 90d | 2026-09-30 | 6 | 5 | 2 | 1 | 1 | 22 |
+| last180d | 2026-07-02 | 6 | 6 | 2 | 1 | 1 | 23 |
+| 360d | 2026-01-03 | 6 | 29 | 2 | 2 | 1 | 59 |
+| last720d | 2025-01-08 | 10 | 50 | 2 | 13 | 3 | 109 |
+
+## Distribution status
+
+Reported by **17** distros on [repology.org](https://repology.org/project/twitch-tui). **2** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `3.0.3` | ⚠️ outdated |
+| Nix unstable | `3.0.4` | ✅ latest |
 
 ## Improve this data
 
@@ -63,4 +72,4 @@ Install metadata for twitch-tui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:04:40Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:02:40Z._
