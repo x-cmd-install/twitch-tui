@@ -5,7 +5,7 @@
   visiblename: twitch-tui
   version: 3.0.3
   origversion: 3.0.3-1
-  status: newest
+  status: outdated
   summary: Twitch chat in the terminal
   licenses:
     - MIT
@@ -28,7 +28,7 @@
   visiblename: net-p2p/twitch-tui
   version: 3.0.4
   origversion: null
-  status: untrusted
+  status: newest
   summary: Twitch chat in the terminal
   maintainers:
     - yuri@freebsd.org
@@ -41,7 +41,7 @@
   visiblename: twitch-tui
   version: 3.0.3
   origversion: 3.0.3-1
-  status: newest
+  status: outdated
   summary: Twitch chat in the terminal
   licenses:
     - MIT
@@ -53,7 +53,7 @@
   visiblename: twitch-tui
   version: 3.0.3
   origversion: 3.0.3-1
-  status: newest
+  status: outdated
   summary: Twitch chat in the terminal
   licenses:
     - MIT
@@ -65,7 +65,7 @@
   visiblename: twitch-tui
   version: 3.0.3
   origversion: 3.0.3-1
-  status: newest
+  status: outdated
   summary: Twitch chat in the terminal
   licenses:
     - MIT
@@ -139,7 +139,7 @@
 - repo: nix_unstable
   srcname: twitch-tui
   visiblename: twitch-tui
-  version: 3.0.3
+  version: 3.0.4
   origversion: null
   status: newest
   summary: Twitch chat in the terminal
